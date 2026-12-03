@@ -5,7 +5,7 @@
   --link-hover: #0a4f8c;
   --line: #f2f3f3;
   --muted: #7a8288;
-  --ccf: #d10000;
+  --ccf: #000;
   --sidebar: 248px;
   --page: 1080px;
 }
@@ -165,7 +165,7 @@ a:hover { color: var(--link-hover); text-decoration: underline; }
 
 .pubs li { margin: 0 0 0.95em; overflow-wrap: break-word; }
 
-.pubs .ccf { color: var(--ccf); font-weight: 600; white-space: nowrap; }
+.pubs .ccf { color: var(--ccf); font-weight: 700; white-space: nowrap; }
 
 .pubs em { font-style: italic; }
 
