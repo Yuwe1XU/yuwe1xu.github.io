@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yuwei Xu</title>
-  <meta name="description" content="Yuwei Xu, Ph.D. student at CUHK-Shenzhen. Research in scalable graph learning, multi-agent systems, and response modeling with sparse, noisy data.">
+  <meta name="description" content="Yuwei Xu, Ph.D. student at CUHK-Shenzhen. Research in scalability and efficiency for reliable models at scale.">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -48,12 +48,12 @@
 
     <main class="page">
       <h1>About Me</h1>
-      <p>I am a Ph.D. student in Computer Science at the <a href="https://sds.cuhk.edu.cn/en">School of Data Science</a>, <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>, advised by Prof. <a href="https://chenhao-ma.github.io/">Chenhao Ma</a>. I received my M.Sc. in Artificial Intelligence from <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a> and my B.Eng. in Computer Science and Engineering (Artificial Intelligence) from <a href="https://www.seu.edu.cn/">Southeast University</a>.</p>
-      <p>My research focuses on scalable graph learning and multi-agent systems, as well as reliable response modeling for real-world decision making.</p>
+      <p>I am a Ph.D. student in Computer Science at the School of Data Science, The Chinese University of Hong Kong, Shenzhen, advised by Prof. Chenhao Ma. I received my M.Sc. in Artificial Intelligence from Nanyang Technological University and my B.Eng. in Computer Science and Engineering (Artificial Intelligence) from Southeast University.</p>
+      <p>My research focuses on scalability and efficiency, building reliable models for large-scale applications.</p>
 
       <h2>Research</h2>
-      <p><strong>Scalability.</strong> I develop methods that reduce the time and compute needed for graph learning and simulation. This work spans knowledge graph reasoning (<a href="#tiger">TIGER</a>), temporal graph generation (<a href="#modiff">MoDiff</a>), and LLM-based social simulation (<a href="#toposim">TopoSim</a>). My current focus is on scaling multi-agent systems by reducing redundant inference while preserving realistic interactions.</p>
-      <p><strong>Learning from noisy, long-tail data.</strong> My work at Alimama and Tencent focuses on response estimation for long-tail items. Sparse, noisy feedback makes this an underdetermined problem, where many response curves can fit the same observations. I study how to make these estimates reliable for decision making. Related published work includes our <a href="#causal-action">NeurIPS 2026 paper on causal action modeling</a>.</p>
+      <p>I use graph structure to make learning and simulation more efficient, from knowledge graph reasoning (<a href="#tiger">TIGER</a>) and temporal graph generation (<a href="#modiff">MoDiff</a>) to multi-agent simulation (<a href="#toposim">TopoSim</a>). My current focus is reducing the time and compute needed to scale LLM-based multi-agent systems.</p>
+      <p>At Alimama and Tencent, I develop efficient, stable response models for long-tail items, where sparse, noisy feedback makes estimation underdetermined. This work aims to make reliable response estimation practical at production scale. Related published work includes our <a href="#causal-action">NeurIPS 2026 paper on causal action modeling</a>.</p>
 
       <h2>Experience</h2>
       <ul>
@@ -62,11 +62,17 @@
       </ul>
 
       <h2>Selected Publications</h2>
+      <p class="pub-note"><sup>*</sup> Equal contribution.</p>
       <ul class="pubs">
         <li id="toposim">
-          <strong>[Preprint]</strong> Topology-Aware LLM-Driven Social Simulation: A Unified Framework for Efficient and Realistic Agent Dynamics<br>
+          <strong>[AAAI&rsquo;27]</strong> Topology-Aware LLM-Driven Social Simulation: A Unified Framework for Efficient and Realistic Agent Dynamics&nbsp;<span class="ccf">(CCF-A)</span><br>
           <em><strong>Yuwei Xu</strong>, Shulun Zhang, Yingli Zhou, Shipei Zeng, Laks V.S. Lakshmanan, and Chenhao Ma</em><br>
           <a href="https://arxiv.org/abs/2604.18011">Paper</a> | <a href="https://github.com/D2I-CUHKSZ/MicroWorld">Code</a>
+        </li>
+        <li id="causal-action">
+          <strong>[NeurIPS&rsquo;26]</strong> Learning Deployable Causal Action Geometry under Temporal Non-Stationarity&nbsp;<span class="ccf">(CCF-A)</span><br>
+          <em>Changjian Liu<sup>*</sup>, Tianyu Wang<sup>*</sup>, <strong>Yuwei Xu</strong><sup>*</sup>, Xiaoxuan Deng, Zhilin Zhang, Yong Gao, Chuan Yu, Jian Xu, and Bo Zheng</em><br>
+          <a href="https://arxiv.org/abs/2610.16644">Paper</a>
         </li>
         <li id="modiff">
           <strong>[KDD&rsquo;25]</strong> MoDiff - Graph Generation with Motif-Aware Diffusion Model&nbsp;<span class="ccf">(CCF-A)</span><br>
@@ -77,11 +83,6 @@
           <strong>[VLDB&rsquo;24]</strong> TIGER: Training Inductive Graph Neural Network for Large-scale Knowledge Graph Reasoning&nbsp;<span class="ccf">(CCF-A)</span><br>
           <em>Kai Wang, <strong>Yuwei Xu</strong>, and Siqiang Luo</em><br>
           <a href="https://www.vldb.org/pvldb/vol17/p2459-luo.pdf">Paper</a> | <a href="https://github.com/KyneWang/TIGER">Code</a>
-        </li>
-        <li id="causal-action">
-          <strong>[NeurIPS&rsquo;26]</strong> Learning Deployable Causal Action Geometry under Temporal Non-Stationarity&nbsp;<span class="ccf">(CCF-A)</span><br>
-          <em>Changjian Liu, Tianyu Wang, <strong>Yuwei Xu</strong>, Xiaoxuan Deng, Zhilin Zhang, Yong Gao, Chuan Yu, Jian Xu, and Bo Zheng</em><br>
-          <a href="https://arxiv.org/abs/2610.16644">Paper</a>
         </li>
       </ul>
       <p class="more"><a href="publications.html">All publications</a></p>

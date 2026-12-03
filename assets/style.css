@@ -159,6 +159,8 @@ a:hover { color: var(--link-hover); text-decoration: underline; }
 
 .page a { font-weight: 500; }
 
+.page .pub-note { font-size: 0.875rem; }
+
 .pubs { margin: 0.2em 0 0; padding-left: 1.2em; }
 
 .pubs li { margin: 0 0 0.95em; overflow-wrap: break-word; }
